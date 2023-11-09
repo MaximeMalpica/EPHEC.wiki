@@ -14,12 +14,15 @@ la seul utilisatrice de cet outils est la cliente, étant donné qu'elle possèd
 
 ## Fonctionnalité
 * Tableau de bord
+
 L'utilisateur peut examiner la liste des sites sous sa responsabilité et leurs états actuelle. Si une intervention de l'utilisateur est nécessaire sur l'un des sites, un avertissement se déclenchera automatiquement. Cette fonction est d'une haute importance car elle assure la gestion proactive et efficiente des sites qui lui sont confiés.
 
 * Ajout de sites
+
 L'option d'intégration de nouveaux sites est à disposition de l'utilisateur, lui permettant de spécifier le type de site, les tests à exécuter, ainsi que les données critiques à conserver. Cette capacité est d'une importance vitale pour la réussite globale du projet, car elle favorise une adaptation fluide aux besoins évolutifs de l'utilisateur, garantissant ainsi une gestion souple et complète des sites sous sa responsabilités.
 
 * Indicateur de performance
+
 L'utilisateur peut vérifier l'état de chaque site en utilisant divers indicateurs qu'elle aura préalablement sélectionnés pour ceux-ci. En cas d'anomalie, le programme identifiera les causes possibles du dysfonctionnement, en affichant les messages d'erreur en fonction des indicateurs choisis, ainsi que l'option de consulter tous les indicateurs disponibles. Cette caractéristique est essentielle pour maintenir le bon fonctionnement des sites qui lui sont confiés, permettant une réponse rapide et efficace aux problèmes éventuels.
 
 * Notifications automatiques
