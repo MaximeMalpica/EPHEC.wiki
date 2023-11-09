@@ -37,7 +37,7 @@ Il sera possible pour l'utilisateur d'accéder aux sites par le biais d'une lign
 Pour garantir une maintenance efficace du projet, il est crucial que le code soit codé en Python, assurant ainsi son bon fonctionnement même après le déploiement. Cette approche permettra à la cliente d'effectuer des opérations de maintenance de manière efficace. De plus, une interface en ligne de commande doit être intégrée au projet, simplifiant ainsi les éventuelles opérations de débogage que la cliente pourrait envisager.
 
 ## Gestion de projet
-Le projet va être réalisé sur une durée de 5 semaines en différentes phases.
+Le projet va être réalisé sur une durée de 6 semaines en différentes phases.
 
 * Phase 1 : Analyse et conception
 
