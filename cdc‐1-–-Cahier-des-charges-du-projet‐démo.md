@@ -35,13 +35,13 @@ Pour garantir une maintenance efficace du projet, il est crucial que le code soi
 Le projet va être réaliser sur une durée de 5 semaines en différente phases.
 
 * Phase 1 : Analyse et conception
-
+Pendant cette première phase d'une semaine, l'accent sera mis sur l'examen minutieux des exigences de l'utilisateur. Cet examen en profondeur contribuera à la détermination des caractéristiques particulières nécessaires et à l'élaboration d'une conception détaillée du système, assurant ainsi une compréhension précise des buts du projet.
 
 * Phase 2 : Développement et test 
+Cette phase de 3 semaine vise au développement de l'outil. Les caractéristiques définies lors de la phase de conception seront concrétisées et soumises à des essais itératifs. Cette approche itérative fréquente assurera la qualité du code et garantira que le produit final satisfait les attentes de l'utilisateur. Des évaluations rigoureuses seront systématiquement réalisées à chaque étape pour détecter et résoudre promptement tout éventuel souci.
 
-
-* Phase 3 : 
-
+* Phase 3 : Déploiement et Évaluation Finale
+Dans cette dernière phase de 2 semaine, le projet sera mis en service dans l'environnement de production. L'outil subira une évaluation approfondie de ses performances, de sa stabilité et de sa convivialité. Toute problématique persistante sera résolue, et des modifications finales seront apportées si nécessaire afin d'assurer une expérience utilisateur optimale. De plus, une évaluation finale du projet avec l'utilisateur sera réalisée pour vérifier que toutes les exigences ont été pleinement comblées.
 
 ## Validation du Project 
 Pour la validation du projet jusqu'à son produit final, il est essentiel que toutes les fonctionnalités mentionnées précédemment soient intégrées et opérationnel.
