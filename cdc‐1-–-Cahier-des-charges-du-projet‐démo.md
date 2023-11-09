@@ -26,9 +26,11 @@ L'option d'intégration de nouveaux sites est à disposition de l'utilisateur, l
 L'utilisateur peut vérifier l'état de chaque site en utilisant divers indicateurs qu'elle aura préalablement sélectionnés pour ceux-ci. En cas d'anomalie, le programme identifiera les causes possibles du dysfonctionnement, en affichant les messages d'erreur en fonction des indicateurs choisis, ainsi que l'option de consulter tous les indicateurs disponibles. Cette caractéristique est essentielle pour maintenir le bon fonctionnement des sites qui lui sont confiés, permettant une réponse rapide et efficace aux problèmes éventuels.
 
 * Notifications automatiques
+
 Des notifications automatiques seront déclenchées instantanément en cas de dysfonctionnement ou de modification de l'état d'un site. Par contre si un site est rencontre un problème tout en restant en fonction, ces alertes seront transmises pendant les heures de travail définies par l'utilisateur. Elles seront dirigées vers la station de travail de l'utilisateur et, si configuré de cette manière, envoyées par courrier électronique. Il convient de noter que, bien que cette fonctionnalité soit hautement bénéfique pour maintenir la qualité des sites, elle ne revêt pas une priorité absolue dans le cadre du projet.
 
 * Accès aux sites via terminal
+
 Il sera possible pour l'utilisateur d'accéder aux sites par le biais d'une ligne de commande. Cette fonctionnalité lui permettra d'effectuer des vérifications sur divers paramètres des sites et de procéder à des correctifs pour rétablir leur fonctionnement en cas de dysfonctionnement. De plus, elle offrira à l'utilisateur un accès direct à toutes les informations du site, sans dépendre de l'indicateur de performance, garantissant ainsi un accès rapide et efficace aux données indispensables pour maintenir les sites en état de marche.
 
 ## Contraintes 
@@ -38,12 +40,15 @@ Pour garantir une maintenance efficace du projet, il est crucial que le code soi
 Le projet va être réaliser sur une durée de 5 semaines en différente phases.
 
 * Phase 1 : Analyse et conception
+
 Pendant cette première phase d'une semaine, l'accent sera mis sur l'examen minutieux des exigences de l'utilisateur. Cet examen en profondeur contribuera à la détermination des caractéristiques particulières nécessaires et à l'élaboration d'une conception détaillée du système, assurant ainsi une compréhension précise des buts du projet.
 
 * Phase 2 : Développement et test 
+
 Cette phase de 3 semaine vise au développement de l'outil. Les caractéristiques définies lors de la phase de conception seront concrétisées et soumises à des essais itératifs. Cette approche itérative fréquente assurera la qualité du code et garantira que le produit final satisfait les attentes de l'utilisateur. Des évaluations rigoureuses seront systématiquement réalisées à chaque étape pour détecter et résoudre promptement tout éventuel souci.
 
 * Phase 3 : Déploiement et Évaluation Finale
+
 Dans cette dernière phase de 2 semaine, le projet sera mis en service dans l'environnement de production. L'outil subira une évaluation approfondie de ses performances, de sa stabilité et de sa convivialité. Toute problématique persistante sera résolue, et des modifications finales seront apportées si nécessaire afin d'assurer une expérience utilisateur optimale. De plus, une évaluation finale du projet avec l'utilisateur sera réalisée pour vérifier que toutes les exigences ont été pleinement comblées.
 
 ## Validation du Project 
