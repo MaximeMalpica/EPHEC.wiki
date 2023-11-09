@@ -56,11 +56,3 @@ Pour la validation du projet jusqu'à son produit final, il est essentiel que to
 
 ## Prototype / MVP
 Pour cette première version du développement, l'outils est en mesure d'offrir les fonctionnalités fondamentale destinée à surveiller l'état des sites. Chaque site sera doté d'un statut classifié de 2 manière, "opérationnel" (OK) ou "en panne". Cette classification sera actualisée en temps réel, se basant sur les données transmises par les sites.
-
-
-
-
-
-
-
-
