@@ -51,7 +51,7 @@ Cette phase de 3 semaine vise au développement de l'outil. Les caractéristique
 
 Dans cette dernière phase de 2 semaine, le projet sera mis en service dans l'environnement de production. L'outil subira une évaluation approfondie de ses performances, de sa stabilité et de sa convivialité. Toute problématique persistante sera résolue, et des modifications finales seront apportées si nécessaire afin d'assurer une expérience utilisateur optimale. De plus, une évaluation finale du projet avec l'utilisateur sera réalisée pour vérifier que toutes les exigences ont été pleinement comblées.
 
-## Validation du Project 
+## Validation du Projet 
 Pour la validation du projet jusqu'à son produit final, il est essentiel que toutes les fonctionnalités mentionnées précédemment soient intégrées et opérationnel.
 
 ## Prototype / MVP
