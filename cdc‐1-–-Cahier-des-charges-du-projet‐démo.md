@@ -1,10 +1,10 @@
 ## Présentation du client
-La cliente nommé Geraldine Durant, possède des connaissances avancées en développement web full stack et en cumule une dizaine d'année  d'expérience notamment avec des petites et très petites entreprises. Elle maitrise différente technologies telles que JavaScript pour le frontend, Node.js pour le backend et des framework comme Angular, React, Vue et Django.
+La cliente nommé Geraldine Durant, possède des connaissances avancées en développement web full stack et cumule une dizaine d'année  d'expérience notamment avec des petites et très petites entreprises. Elle maitrise différentes technologies telles que JavaScript pour le frontend, Node.js pour le backend et des framework comme Angular, React, Vue et Django.
 
-Elle bénéfice de spécialisation dans le domaine de la mise en production avec l'aide de serveur dédiés ou même des VPS et autre types d'hébergement de type cloud. En fonction des exigences fixées, Elle peut s'occupé de la maintenance global du projet comme certaines mises a jours potentielle ou même gestion de panne.
+Elle bénéfice de spécialisation dans le domaine de la mise en production avec l'aide de serveur dédié ou même des VPS et autre type d'hébergement de type cloud. En fonction des exigences fixées, Elle peut s'occupé de la maintenance global du projet comme certaines mises a jours potentielle ou même gestion de panne.
 
 ## Contexte
-La cliente souhaite un outil visant à améliorer l'efficacité de la surveillance de chaque site sous sa responsabilité, en réduisant le temps requis pour cette supervision. Cependant, la diversité des hébergeurs utilisés pour ces sites pose un défi considérable, l'empêchant d'explorer d'autres projets pour d'éventuels clients. Afin de respecter les contraintes de temps, elle préfère délégué la tâches de concevoir cet outils.
+La cliente souhaite un outil visant à améliorer l'efficacité de la surveillance de chaque site sous sa responsabilité, en réduisant le temps requis pour cette supervision. Cependant, la diversité des hébergeurs utilisés pour ces sites pose un défi considérable, l'empêchant d'explorer d'autres projets pour d'éventuels clients. Afin de respecter les contraintes de temps, elle préfère délégué la tâche de concevoir cet outils.
 
 ## Objectif
 Il est impératif que le projet puisse gérer simultanément plusieurs sites distincts, offrant la faculté de visualiser leurs diverses états. En cas de problème sur l'un de ces sites, le système doit être en mesure de identifier les éventuelles causes de ce dysfonctionnement. Cette caractéristique est d'une importance vitale, car elle autorisera la cliente à consacrer plus de temps au développement de projets pour ses clients tout en assurant une surveillance efficace de ses sites actuels.
