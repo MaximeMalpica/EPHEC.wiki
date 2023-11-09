@@ -41,7 +41,7 @@ Le projet va être réaliser sur une durée de 5 semaines en différente phases.
 
 * Phase 1 : Analyse et conception
 
-Pendant cette première phase d'une semaine, l'accent sera mis sur l'examen minutieux des exigences de l'utilisateur. Cet examen en profondeur contribuera à la détermination des caractéristiques particulières nécessaires et à l'élaboration d'une conception détaillée du système, assurant ainsi une compréhension précise des buts du projet.
+Pendant cette première phase d'une semaine, l'accent sera mis sur l'analyse minutieux des exigences de l'utilisateur. Cet analyse en profondeur contribuera à la détermination des caractéristiques particulières nécessaires et à l'élaboration d'une conception détaillée du système, assurant ainsi une compréhension précise des buts du projet.
 
 * Phase 2 : Développement et test 
 
