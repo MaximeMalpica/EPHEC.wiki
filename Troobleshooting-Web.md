@@ -18,7 +18,7 @@ J'ai donc modifier le port dans le fichier /etc/apache2/apche2.conf.
 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/6800f671-1c10-4913-90d0-606b79ee73be)
 
-Une fois le numéro de port modifier, la commande _links http://www.formation.lab_ affiche bien la page par défaut.
+Une fois le numéro de port modifier, la commande _links http://www.formation.lab_ affiche bien la page par défaut. De plus les paquets sur Wireshark sont bien transmis et reçu.
 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/fdc31573-cf4f-463e-a6c1-ed01a5366200)
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/e4c749c4-3855-4faf-8084-1ab5326b4c7b)
