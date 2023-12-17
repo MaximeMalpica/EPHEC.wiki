@@ -10,8 +10,14 @@ Le site est http://www.formation.lab inaccessible et on peut voir sur la trace W
 voit que le serveur renvoie “RST” donc n’arrive pas à atteindre le serveur.
 
 ### Proposition de solution
+Dans un premier temps, on vérifier si le processus apache2 fonctionne et si il écoute sur le bon port. on peut voir que le processus apaceh2 est bien actif mais celui-ci n'écoute pas sur le bon port. Il écoute sur le port 8080 alors que le port devrait être 80.
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/648e2e82-83c9-4dbb-a303-1245e79b799c)
+J'ai donc modifier le port dans le fichier /etc/apache2/apche2.conf,
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/6800f671-1c10-4913-90d0-606b79ee73be)
+Une fois le numéro de port modifier, la commande _links http://www.formation.lab_ affiche bien la page par défaut.
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/fdc31573-cf4f-463e-a6c1-ed01a5366200)
 
-## Situation 1
+## Situation 2
 ### Collecte des symptômes
 
 ### Description du problème
