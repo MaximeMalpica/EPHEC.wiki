@@ -1,3 +1,10 @@
+* Titre : Troubleshooting DNS
+* Nom : Malpica Arana
+* Prénom : Maxime
+* Matricule : HE202259
+* Classe : 2TL2
+* Date : 17/12/2023
+
 ## Situation 1
 ### Collecte des symptômes
 * _links http://www.formation.lab_ : Links me permet de visualiser la page web http://www.formation.lab via le terminal. Ici on observe une erreur "Connection refused" 
