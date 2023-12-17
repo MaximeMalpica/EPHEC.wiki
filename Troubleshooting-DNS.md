@@ -13,6 +13,8 @@ Commande utilisé :
 * Wireshark sur le resolver ; Wireshark permet permet d'analyser les paquets qui sont envoyés sur le réseau et de lire leur contenu. Je l'ai donc utilisé sur le cable menant resolver pour analyser le traffic du resolver. 
 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/0e3f6248-9255-488c-aa98-85d85614d023)
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/551f6b3d-9341-4b46-aa20-e9e39e69f468)
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/2db217ef-bb10-4326-a850-9ea27a09ccd9)
 
 ### Description du problème 
 
