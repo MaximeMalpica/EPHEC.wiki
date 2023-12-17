@@ -41,15 +41,24 @@ L'observation faite ici indique que le DNS ne fournit pas la bonne adresse IP, d
 * Ajout des lignes suivante dans le fichier etc/bind/named.conf du resolver:
 
 zone "formation.lab." IN {
+
 type forward;
 forwarders { 192.168.0.2; };
+
 forward only;
+
 };
+
 zone "0.168.192.in-addr.arpa." IN {
+
 type forward;
+
 forwarders { 192.168.0.2; };
+
 forward only;
+
 };
+
 * Test _dig resolver.formation.lab_ et _dig dhcpd.formation.lab_ pour vérifier le bon fonctionnement des requêtes DNS pour le domaine formation.lab.
 * Wireshark sur le résolver ; Wireshark me permet d'analyser les paquets qui sont envoyés sur le réseau et de lire leur contenu. Je l'ai donc utilisé sur le cable menant au resolver pour analyser le traffic du resolver, celui-ci m'indique que le DNS répond bien avec l’IP de sur serveur resolver de l’intranet.
 
