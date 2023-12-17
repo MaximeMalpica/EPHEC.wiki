@@ -28,7 +28,7 @@ Le client-1 arrive a établir une connection avec le resolver mais ne semble ne 
 ### Collecte des symptômes
 Commande utilisée :
 * _dig www.google.com_ ; Cette commande me permet de vérifier si un serveur DNS fonctionne correctement avec une URL donné en paramètre. Je l'ai utilisée pour vérifier la connectivité a internet.
-* _dig resolver.formation.lab_ : Cette commande me permet de vérifier si un serveur DNS fonctionne correctement avec une URL donné en paramètre. Je l'ai utilisée pour vérifier la connectivité au domaine formation.lab .
+* _dig resolver.formation.lab_ : Cette commande me permet de r vérifier la connectivité au domaine formation.lab .
 * _dig dhcpd.formation.lab_ : Cette commande me permet d'effectué une deuxième requête dns afin de vérifier que le problème n'est pas lié a une seul adresse.
 * Wireshark sur le résolver ; Wireshark me permet d'analyser les paquets qui sont envoyés sur le réseau et de lire leur contenu. Je l'ai donc utilisé sur le cable menant au resolver pour analyser le traffic du resolver. 
 
@@ -60,7 +60,16 @@ L'observation faite ici indique que le DNS ne fournit pas la bonne adresse IP, d
 
 ## SITUATION 3
 ### Collecte des symptômes
+Commande utilisée :
+* dig _resolver.formation.lab_ : Cette commande me permet de vérifier
+* Wireshark sur le résolveur : Wireshark me permet d'analyser les paquets qui sont envoyés entre le client -1 et le resolver.
+* Log SOA : Les log du SOA sont utilisé pour trouver le message d'erreur renvoyé au démarrage du service DNS.
 
 ### Description du problème 
+Le SOA semble incapable de charger la zone formation.lab lors du démarrage du service DNS. L'erreur la plus probable réside dans une mauvaise configuration du fichier de zone de formation.lab.
 
 ### Proposition de solution 
+* Le problème résidait dans le fait que la zone ne se terminait pas par un point, ce qui conduisait le service à ajouter "formation.lab" à la fin de chaque adresse (par exemple, "soa.formation.lab.formation.lab"). La résolution a consisté à ajouter un point à la fin du nom de domaine (par exemple, de "soa.formation.lab" à "soa.formation.lab.").
+
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/24feac22-a83b-475e-902b-dd0d39d48b2c)
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/f9590165-639e-40e8-867a-737ebc78d204)
