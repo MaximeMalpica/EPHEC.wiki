@@ -13,11 +13,13 @@ Commande utilisé :
 * Wireshark sur le resolver ; Wireshark permet permet d'analyser les paquets qui sont envoyés sur le réseau et de lire leur contenu. Je l'ai donc utilisé sur le cable menant resolver pour analyser le traffic du resolver. 
 
 Resultat obtenu : 
+
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/0e3f6248-9255-488c-aa98-85d85614d023)
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/551f6b3d-9341-4b46-aa20-e9e39e69f468)
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/2db217ef-bb10-4326-a850-9ea27a09ccd9)
 
 Conclusion :
+
 Le client -1 arrive a contacter le resolver mais lors d'un requête dns il n'arrive pas a savoir a quel adresse il doit effectuer la demande. Le resolver ne reçoit aucune requête et le client -1 affiche un message d'erreur qui indique qu'aucun server est joignable.
 
 ### Description du problème 
