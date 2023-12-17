@@ -14,7 +14,7 @@ Dans un premier temps, on vérifier si le processus apache2 fonctionne et si il 
 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/648e2e82-83c9-4dbb-a303-1245e79b799c)
 
-J'ai donc modifier le port dans le fichier /etc/apache2/apche2.conf.
+J'ai donc modifier le port dans le fichier de configuration /etc/apache2/apache2.conf.
 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/6800f671-1c10-4913-90d0-606b79ee73be)
 
@@ -28,9 +28,24 @@ Une fois le numéro de port modifier, la commande _links http://www.formation.la
 ### Collecte des symptôme
 * _links http://www.formation.lab_ : Links me permet de visualiser la page web http://www.formation.lab via le terminal. Ici on observe une erreur "404 Not Found".
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/64fdc232-a78c-43b6-967a-a78c47b35694)
-* Wireshark : dd
+* Wireshark : Wireshark situé au niveau du client va me permettre de vérifier si il y a potentiellement des pertes de paquet entre le client et le server web.
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/cfbc0d55-3d6f-451d-8208-39061e1137ce)
 
 ### Description du problème
 
 ### Proposition de solution
+Dans un premier temps, nous allons vérifier minutieusement le fichier de configuration /etc/apache2/apache2.conf. On peut déjà apercevoir qu'il manque la ligne `DirectoryIndex index.html` qui permet d'indiquer quel fichier doit être utilisé comme page d'index par défaut.
+
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/3377919b-ddf0-45d3-a2af-8b596be8a381)
+
+J'ai donc ajouter cette ligne au fichier de configuration.
+
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/a6bdaf23-c0c4-43a9-b29a-cac28c741aca)
+
+Une fois le fichier de configuration modifier, j'effectue la commande _links http://www.formation.lab -force-html_ pour vérifier mes modifications et celle-ci affiche bien la page par défaut. De plus les paquets sur Wireshark sont bien transmis et reçu, le paquet sélectionner est la page html.
+
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/2facf0f5-893c-46a4-b397-5072bbe12228)
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/4ff5c107-3b17-4312-91e7-3c8dad3f6839)
+
+
+
