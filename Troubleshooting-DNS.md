@@ -39,6 +39,7 @@ L'observation faite ici indique que le DNS ne fournit pas la bonne adresse IP, d
 
 ### Proposition de solution 
 * Ajout des lignes suivante dans le fichier etc/bind/named.conf du resolver:
+
 zone "formation.lab." IN {
 type forward;
 forwarders { 192.168.0.2; };
