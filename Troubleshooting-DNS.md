@@ -7,7 +7,7 @@
 
 ## SITUATION 1
 ### Collecte des symptômes
-Commande utilisé : 
+Commande : 
 * _ping 192.168.0.1_ ; Cette me permet de vérifier la connectivité entre 2 machines. Je l'ai utilisée pour vérifier la connectivité entre client -1 et le resolver.
 * _dig www.google.com_ ; Cette commande me permet de vérifier si un serveur DNS fonctionne correctement avec une URL donné en paramètre. Je l'ai utilisée pour vérifier la connectivité a internet.
 * Wireshark sur le resolver ; Wireshark me permet d'analyser les paquets qui sont envoyés sur le réseau et de lire leur contenu. Je l'ai donc utilisé sur le cable menant au resolver pour analyser le traffic du resolver. 
@@ -26,7 +26,7 @@ Le client-1 arrive a établir une connection avec le resolver mais ne semble ne 
 
 ## SITUATION 2
 ### Collecte des symptômes
-Commande utilisée :
+Commande :
 * _dig www.google.com_ ; Cette commande me permet de vérifier si un serveur DNS fonctionne correctement avec une URL donné en paramètre. Je l'ai utilisée pour vérifier la connectivité a internet.
 * _dig resolver.formation.lab_ : Cette commande me permet de r vérifier la connectivité au domaine formation.lab .
 * _dig dhcpd.formation.lab_ : Cette commande me permet d'effectué une deuxième requête dns afin de vérifier que le problème n'est pas lié a une seul adresse.
@@ -60,7 +60,7 @@ L'observation faite ici indique que le DNS ne fournit pas la bonne adresse IP, d
 
 ## SITUATION 3
 ### Collecte des symptômes
-Commande utilisée :
+Commande :
 * dig _resolver.formation.lab_ : Cette commande me permet de vérifier
 * Wireshark sur le résolveur : Wireshark me permet d'analyser les paquets qui sont envoyés entre le client -1 et le resolver.
 * Log SOA : Les log du SOA sont utilisé pour trouver le message d'erreur renvoyé au démarrage du service DNS.
