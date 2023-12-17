@@ -32,8 +32,7 @@ Une fois le numéro de port modifier, la commande _links http://www.formation.la
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/cfbc0d55-3d6f-451d-8208-39061e1137ce)
 
 ### Description du problème
-Le site nous renvoie un message d’erreur expliquant qu’il y aurait un potentiel problème de
-configuration mais il y a bien une discussion entre le client et le serveur et aucune perte.
+Le site nous renvoie un message d’erreur expliquant qu’il y aurait un potentiel problème de configuration mais il y a bien une discussion entre le client et le serveur et aucune perte.
 
 ### Proposition de solution
 Dans un premier temps, nous allons vérifier minutieusement le fichier de configuration /etc/apache2/apache2.conf. On peut déjà apercevoir qu'il manque la ligne `DirectoryIndex index.html` qui permet d'indiquer quel fichier doit être utilisé comme page d'index par défaut.
