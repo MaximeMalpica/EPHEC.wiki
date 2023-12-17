@@ -22,6 +22,7 @@ Une fois le numéro de port modifier, la commande _links http://www.formation.la
 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/fdc31573-cf4f-463e-a6c1-ed01a5366200)
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/e4c749c4-3855-4faf-8084-1ab5326b4c7b)
+![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/0490b631-aacb-4dbc-a776-0ddaa7123794)
 
 ## Situation 2
 ### Collecte des symptômes
