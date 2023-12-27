@@ -9,15 +9,16 @@
 ### Collecte des symptômes
 * _links http://www.formation.lab_ : Links me permet de visualiser la page web http://www.formation.lab via le terminal. Ici on observe une erreur "Connection refused" 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/368a710d-aaa8-40be-9940-5cbcd15dcb4f)
-* Wireshark : Wireshark me permet de visualiser les requêtes effectué au niveau du client en profondeur. 
+* Wireshark : Wireshark me permet de visualiser les requêtes effectué au niveau du client en profondeur. Ici je remarque un flag "RST" lors de ma tentative de connection. 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/b228fc74-9adf-419d-9a2d-fe8a2122b24f)
 
 ### Description du problème
-Le site est http://www.formation.lab inaccessible et on peut voir sur la trace Wireshark que le client n’y a pas accès. On voit qu’il y a bien un échange mais dès que le client essaye d’appeler le serveur apache, on
-voit que le serveur renvoie “RST” donc n’arrive pas à atteindre le serveur.
+Le site http://www.formation.lab est inaccessible et on peut voir sur la trace Wireshark que le client n’y a pas accès. On voit qu’il y a bien un échange DNS afin de récupérer l'adresse IP du server apache mais dès que le client essaye d’appeler le serveur apache avec son IP celui-ci lui renvoie un flag “RST” dès sa tentative de synchronisation. Il a donc un problème d'écoute (de reception des requêtes http) au niveau du server apache.
 
 ### Proposition de solution
-Dans un premier temps, on vérifier si le processus apache2 fonctionne et si il écoute sur le bon port. on peut voir que le processus apaceh2 est bien actif mais celui-ci n'écoute pas sur le bon port. Il écoute sur le port 8080 alors que le port devrait être 80.
+Dans un premier temps, on vérifier si le processus apache2 fonctionne et si il écoute sur le bon port. 
+Via la commande _netstat -nltpu_ : je peux visualiser les différents processus et a quel port il sont associé.
+On peut voir que le processus apache2 est bien actif mais celui-ci n'écoute pas sur le bon port. Il écoute sur le port 8080 alors que le port devrait être 80 afin de respecter le protocole http.
 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/648e2e82-83c9-4dbb-a303-1245e79b799c)
 
