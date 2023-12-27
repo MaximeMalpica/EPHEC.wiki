@@ -49,6 +49,7 @@ L'observation faite ici indique que le DNS n'arrive tout simplement pas a résou
 `forwarders { 192.168.0.2; };`
 `forward only;`
 `};`
+
 Ces lignes permettent donc au resolver de savoir quel SOA contacter pour une requête DNS vers la zone formation.lab.
 
 * Test _dig resolver.formation.lab_ et _dig dhcpd.formation.lab_ pour vérifier le bon fonctionnement des requêtes DNS pour le domaine formation.lab.
