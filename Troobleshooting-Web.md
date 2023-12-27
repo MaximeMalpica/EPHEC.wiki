@@ -26,7 +26,7 @@ J'ai donc modifier le port dans le fichier de configuration /etc/apache2/apache2
 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/6800f671-1c10-4913-90d0-606b79ee73be)
 
-Une fois le numéro de port modifier, la commande _links http://www.formation.lab_ affiche bien la page par défaut. De plus les paquets sur Wireshark sont bien transmis et reçu.
+Une fois le numéro de port modifier, sur client-1 pour j'effectue la commande _links http://www.formation.lab_, celle-ci affiche bien la page par défaut. De plus les paquets sur Wireshark sont bien transmis et reçu.
 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/fdc31573-cf4f-463e-a6c1-ed01a5366200)
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/e4c749c4-3855-4faf-8084-1ab5326b4c7b)
@@ -51,7 +51,7 @@ J'ai donc ajouter cette ligne au fichier de configuration.
 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/a6bdaf23-c0c4-43a9-b29a-cac28c741aca)
 
-Une fois le fichier de configuration modifier, j'effectue la commande _links http://www.formation.lab -force-html_ pour vérifier mes modifications et celle-ci affiche bien la page par défaut. De plus les paquets sur Wireshark sont bien transmis et reçu, le paquet sélectionner est la page html.
+Une fois le fichier de configuration modifier, je me redirige sur le client-1 et effectue la commande _links http://www.formation.lab -force-html_ pour vérifier mes modifications et celle-ci affiche bien la page par défaut. De plus les paquets sur Wireshark sont bien transmis et reçu, le paquet sélectionner est la page html.
 
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/2facf0f5-893c-46a4-b397-5072bbe12228)
 ![image](https://github.com/MaximeMalpica/EPHEC/assets/147186523/4ff5c107-3b17-4312-91e7-3c8dad3f6839)
