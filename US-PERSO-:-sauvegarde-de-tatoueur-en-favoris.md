@@ -1,4 +1,4 @@
-# US PERSO : ajouter en favoris de tatoueurs
+# US PERSO : ajouter en favoris des tatoueurs
 ## Condition :
 En tant qu'utilisateur, je veux sauvegarder des tatoueurs en favoris pour rapidement les retrouver lors de mes prochaines visites.
 
