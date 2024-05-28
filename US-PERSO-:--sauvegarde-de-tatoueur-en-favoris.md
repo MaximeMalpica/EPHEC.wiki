@@ -1,13 +1,13 @@
-#US PERSO : ajouter en favoris de tatoueurs
-##Condition :
+# US PERSO : ajouter en favoris de tatoueurs
+## Condition :
 En tant qu'utilisateur, je veux sauvegarder des tatoueurs en favoris pour rapidement les retrouver lors de mes prochaines visites.
 
-##Description :
+## Description :
 Lorsque je parcours les tatoueurs sur la plateforme, je devrais avoir la possibilité d'ajouter en favoris un tatoueur. Cette fonctionnalité permet aux utilisateurs 
 d'interagir avec le contenu, d'exprimer leurs préférences. Lorsqu'un utilisateur ajoute en favori un tatoueur, cela devrait être reflété sur la plateforme via une 
 section 'favoris' ou chaque tatoueur ajouté en favoris est affiché.
 
-##Critères d'Acceptation :
+## Critères d'Acceptation :
 La fonction de "like" doit être clairement affichée sur la page d'un tatoueur.
 Les utilisateurs doivent pouvoir ajouter en favoris un tatoueurs en un seul clic ou tap.
 Une fois aimé, un pop-up doit indiquer visuellement à l'utilisateur qu'il a ajouté en favoris un tatoueur.
