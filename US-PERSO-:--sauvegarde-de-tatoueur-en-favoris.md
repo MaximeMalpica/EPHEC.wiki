@@ -4,7 +4,7 @@
 En tant qu'utilisateur, je veux sauvegarder des tatoueurs en favoris pour rapidement les retrouver lors de mes prochaines visites.
 
 ## Description : 
-Lorsque je parcours les de tatoueurs sur la plateforme, je devrais avoir la possibilité d'ajouter en favoris un tatoueurs. Cette fonctionnalité permet aux utilisateurs d'interagir avec le contenu, d'exprimer leurs préférences. Lorsqu'un utilisateur ajouer en favoris un tatoueurs, cela devrait être reflété sur la plateforme via une section 'favoris' ou chaque tatoueurs ajoute en favoris est afficher. 
+Lorsque je parcours les tatoueurs sur la plateforme, je devrais avoir la possibilité d'ajouter en favoris un tatoueurs. Cette fonctionnalité permet aux utilisateurs d'interagir avec le contenu, d'exprimer leurs préférences. Lorsqu'un utilisateur ajouer en favoris un tatoueurs, cela devrait être reflété sur la plateforme via une section 'favoris' ou chaque tatoueurs ajoute en favoris est afficher. 
 
 ## Critères d'Acceptation :
 
